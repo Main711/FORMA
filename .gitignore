@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.log
+data/*.tmp
+data/*.bak
+.env

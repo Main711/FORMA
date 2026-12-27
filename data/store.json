@@ -1,0 +1,1127 @@
+{
+  "users": [
+    {
+      "id": "initial-customer",
+      "name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+      "email": "hello@forma.store",
+      "phone": "\u002B7 900 000-00-01",
+      "passwordHash": "pbkdf2.100000.o01Q3FjXZFKqe14lmtIa1A==.aAL7V1cp2kT0vIrkSi\u002B9yojmTzg6G58frp6pyz3w/XY=",
+      "role": "customer",
+      "savedProductIds": [
+        "p1",
+        "p2"
+      ]
+    },
+    {
+      "id": "initial-moderator",
+      "name": "\u041C\u043E\u0434\u0435\u0440\u0430\u0442\u043E\u0440",
+      "email": "team@forma.store",
+      "phone": "\u002B7 900 000-00-02",
+      "passwordHash": "EcCRVSb0ft80\u002BtgmLDq5hA==:kwTzlLChCUvohSVYGBMI/nQ0/FHGzbBV3aa3DJ8eqKY=",
+      "role": "moderator",
+      "savedProductIds": []
+    },
+    {
+      "id": "initial-admin",
+      "name": "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440",
+      "email": "admin@forma.store",
+      "phone": "\u002B7 900 000-00-03",
+      "passwordHash": "pbkdf2.100000.hpnKjui5xrxhz2eryPgrVQ==.K9AVXk0X2\u002BewGTaOpL7TuqcG\u002BxCAGuT8I7T\u002BqWi2hB0=",
+      "role": "admin",
+      "savedProductIds": []
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 Studio One",
+      "brand": "Sennheiser",
+      "category": "\u0410\u0443\u0434\u0438\u043E",
+      "productType": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438",
+      "price": 18990,
+      "stock": 19,
+      "image": "photo-1505740420928-5e560c06d30e",
+      "color": "\u0413\u0440\u0430\u0444\u0438\u0442",
+      "rating": 4.9,
+      "reviewCount": 130,
+      "description": "\u0422\u043E\u0447\u043D\u044B\u0439, \u043E\u0431\u044A\u0451\u043C\u043D\u044B\u0439 \u0437\u0432\u0443\u043A \u0438 \u043C\u044F\u0433\u043A\u0438\u0435 \u0430\u043C\u0431\u0443\u0448\u044E\u0440\u044B \u0434\u043B\u044F \u0434\u043E\u043B\u0433\u0438\u0445 \u043F\u043E\u0435\u0437\u0434\u043E\u043A \u0438 \u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u043F\u043B\u0435\u0439\u043B\u0438\u0441\u0442\u043E\u0432. \u0414\u043E 50 \u0447\u0430\u0441\u043E\u0432 \u0440\u0430\u0431\u043E\u0442\u044B, \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0435 \u0448\u0443\u043C\u043E\u043F\u043E\u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0438 \u0441\u043A\u043B\u0430\u0434\u044B\u0432\u0430\u044E\u0449\u0430\u044F\u0441\u044F \u043A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F.",
+      "specs": {
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth 5.3 / USB-C",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 50 \u0447\u0430\u0441\u043E\u0432",
+        "\u0412\u0435\u0441": "250 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [
+        {
+          "id": "3aee1b0057c54e88b2a5d575bee1a65d",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 1,
+          "text": "\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u0432\u0430\u044B\u0444\u044B\u0432\u0444\u044B\u0432",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "4700636fdfaf4df8a704327860a6dab6",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u043F",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "da24bf23f8974bcea4ac5e2c52c7f759",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "gffggfdfgdfg",
+          "date": "27 \u043D\u043E\u044F\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "c64a29f1ed314cc1a7ebd988e8588f99",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430",
+          "date": "27 \u043D\u043E\u044F\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "e1bf7225743f4c72a27b43484651386f",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430",
+          "date": "27 \u043D\u043E\u044F\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "6dc757eb6ced4a8db4c4561d08a4459e",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430",
+          "date": "27 \u043D\u043E\u044F\u0431\u0440\u044F",
+          "reply": ""
+        }
+      ],
+      "currentPrice": 18990
+    },
+    {
+      "id": "p2",
+      "name": "\u041A\u0430\u043C\u0435\u0440\u0430 Pocket 40",
+      "brand": "Sony",
+      "category": "\u0424\u043E\u0442\u043E",
+      "productType": "\u041A\u0430\u043C\u0435\u0440\u0430",
+      "price": 32900,
+      "stock": 19,
+      "image": "photo-1516035069371-29a1b244cc32",
+      "color": "\u0421\u0435\u0440\u0435\u0431\u0440\u043E",
+      "rating": 4.8,
+      "reviewCount": 88,
+      "description": "\u041A\u0430\u0440\u043C\u0430\u043D\u043D\u0430\u044F \u043A\u0430\u043C\u0435\u0440\u0430 \u0441 \u0431\u043E\u043B\u044C\u0448\u0438\u043C \u0441\u0435\u043D\u0441\u043E\u0440\u043E\u043C \u0438 \u043F\u0440\u0438\u044F\u0442\u043D\u043E\u0439 \u0446\u0432\u0435\u0442\u043E\u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0435\u0439. \u0411\u044B\u0441\u0442\u0440\u043E \u0432\u043A\u043B\u044E\u0447\u0430\u0435\u0442\u0441\u044F, \u043B\u0435\u0433\u043A\u043E \u043F\u043E\u043C\u0435\u0449\u0430\u0435\u0442\u0441\u044F \u0432 \u0441\u0443\u043C\u043A\u0443 \u0438 \u0433\u043E\u0442\u043E\u0432\u0430 \u043F\u043E\u0439\u043C\u0430\u0442\u044C \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u044B\u0439 \u043A\u0430\u0434\u0440.",
+      "specs": {
+        "\u041C\u0430\u0442\u0440\u0438\u0446\u0430": "24,2 \u041C\u043F APS-C",
+        "\u0412\u0438\u0434\u0435\u043E": "4K / 30 \u043A\u0430\u0434\u0440\u043E\u0432",
+        "\u0412\u0435\u0441": "390 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [
+        {
+          "id": "7e60af3aa0734abea0bf12848b3a2185",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 1,
+          "text": "\u0440\u043E\u043F\u0440\u043F\u043E\u0440\u043E\u0440\u043E",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "7b646a0ae1824a5884d35cd3db5c6a86",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 3,
+          "text": "\u0432\u043F\u0432\u0430\u043F\u0432\u0430\u043F\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        }
+      ],
+      "currentPrice": 32900
+    },
+    {
+      "id": "p3",
+      "name": "\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438 Pace 02",
+      "brand": "Nike",
+      "category": "\u0421\u043F\u043E\u0440\u0442",
+      "productType": "\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438",
+      "price": 14990,
+      "stock": 20,
+      "image": "photo-1542291026-7eec264c27ff",
+      "color": "\u041A\u0440\u0430\u0441\u043D\u044B\u0439",
+      "rating": 4.7,
+      "reviewCount": 62,
+      "description": "\u041B\u0451\u0433\u043A\u0430\u044F \u0433\u043E\u0440\u043E\u0434\u0441\u043A\u0430\u044F \u043F\u0430\u0440\u0430 \u0441 \u0430\u043C\u043E\u0440\u0442\u0438\u0437\u0438\u0440\u0443\u044E\u0449\u0435\u0439 \u043F\u043E\u0434\u043E\u0448\u0432\u043E\u0439. \u0414\u044B\u0448\u0430\u0449\u0438\u0439 \u0432\u0435\u0440\u0445 \u0438 \u0446\u0435\u043F\u043A\u0438\u0439 \u043F\u0440\u043E\u0442\u0435\u043A\u0442\u043E\u0440 \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0442 \u0434\u043B\u044F \u043F\u0440\u043E\u0433\u0443\u043B\u043E\u043A \u0438 \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0433\u043E \u0440\u0438\u0442\u043C\u0430.",
+      "specs": {
+        "\u0412\u0435\u0440\u0445": "\u0421\u0435\u0442\u043A\u0430 \u0438 \u0437\u0430\u043C\u0448\u0430",
+        "\u041F\u043E\u0434\u043E\u0448\u0432\u0430": "\u041F\u0435\u043D\u0430 EVA",
+        "\u0420\u0430\u0437\u043C\u0435\u0440\u044B": "36\u201346"
+      },
+      "likedBy": [],
+      "reviews": [
+        {
+          "id": "6905d6ab90164022820221e80e5a0c02",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 2,
+          "text": "\u0430\u0430\u0430\u0430\u0430\u0430",
+          "date": "2 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "9ec18c64135e4f39bf3fb49c10f61eee",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 2,
+          "text": "\u043E\u0440\u043E\u043E\u043E\u0440",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        },
+        {
+          "id": "48e5da960d9f4b6abeaf702f7928783d",
+          "author": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+          "rating": 5,
+          "text": "\u0440\u0430\u043F\u0440\u0430\u043F\u0440\u0430",
+          "date": "1 \u0434\u0435\u043A\u0430\u0431\u0440\u044F",
+          "reply": ""
+        }
+      ],
+      "currentPrice": 14990
+    },
+    {
+      "id": "p4",
+      "name": "\u0427\u0430\u0441\u044B Field Automatic",
+      "brand": "Seiko",
+      "category": "\u0410\u043A\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044B",
+      "productType": "\u041D\u0430\u0440\u0443\u0447\u043D\u044B\u0435 \u0447\u0430\u0441\u044B",
+      "price": 27400,
+      "stock": 20,
+      "image": "photo-1523275335684-37898b6baf30",
+      "color": "\u0421\u0442\u0430\u043B\u044C\u043D\u043E\u0439",
+      "rating": 4.9,
+      "reviewCount": 42,
+      "description": "\u041C\u0435\u0445\u0430\u043D\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0447\u0430\u0441\u044B \u0441 \u043B\u0430\u043A\u043E\u043D\u0438\u0447\u043D\u044B\u043C \u0446\u0438\u0444\u0435\u0440\u0431\u043B\u0430\u0442\u043E\u043C \u0438 \u043A\u043E\u0440\u043F\u0443\u0441\u043E\u043C \u0438\u0437 \u043D\u0435\u0440\u0436\u0430\u0432\u0435\u044E\u0449\u0435\u0439 \u0441\u0442\u0430\u043B\u0438. \u0421\u0434\u0435\u0440\u0436\u0430\u043D\u043D\u044B\u0439 \u0434\u0438\u0437\u0430\u0439\u043D, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043B\u0435\u0433\u043A\u043E \u0441\u043E\u0447\u0435\u0442\u0430\u0442\u044C \u043A\u0430\u0436\u0434\u044B\u0439 \u0434\u0435\u043D\u044C.",
+      "specs": {
+        "\u041C\u0435\u0445\u0430\u043D\u0438\u0437\u043C": "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439",
+        "\u041A\u043E\u0440\u043F\u0443\u0441": "\u041D\u0435\u0440\u0436\u0430\u0432\u0435\u044E\u0449\u0430\u044F \u0441\u0442\u0430\u043B\u044C",
+        "\u0412\u043E\u0434\u043E\u0437\u0430\u0449\u0438\u0442\u0430": "10 ATM"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 27400
+    },
+    {
+      "id": "p5",
+      "name": "\u041A\u043E\u043B\u043E\u043D\u043A\u0430 Roam Mini",
+      "brand": "JBL",
+      "category": "\u0410\u0443\u0434\u0438\u043E",
+      "productType": "\u041A\u043E\u043B\u043E\u043D\u043A\u0430",
+      "price": 8900,
+      "stock": 20,
+      "image": "photo-1608043152269-423dbba4e7e1",
+      "color": "\u041A\u0440\u0435\u043C\u043E\u0432\u044B\u0439",
+      "rating": 4.8,
+      "reviewCount": 73,
+      "description": "\u041A\u043E\u043C\u043F\u0430\u043A\u0442\u043D\u0430\u044F \u043A\u043E\u043B\u043E\u043D\u043A\u0430 \u0441 \u0444\u0438\u0440\u043C\u0435\u043D\u043D\u044B\u043C \u0442\u0451\u043F\u043B\u044B\u043C \u0437\u0432\u0443\u0447\u0430\u043D\u0438\u0435\u043C. \u0417\u0430\u0449\u0438\u0442\u0430 \u043E\u0442 \u0431\u0440\u044B\u0437\u0433 \u043F\u043E\u0437\u0432\u043E\u043B\u044F\u0435\u0442 \u0432\u0437\u044F\u0442\u044C \u043C\u0443\u0437\u044B\u043A\u0443 \u043D\u0430 \u043A\u0443\u0445\u043D\u044E, \u0431\u0430\u043B\u043A\u043E\u043D \u0438\u043B\u0438 \u0432 \u043F\u043E\u0435\u0437\u0434\u043A\u0443.",
+      "specs": {
+        "\u041C\u043E\u0449\u043D\u043E\u0441\u0442\u044C": "10 \u0412\u0442",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 12 \u0447\u0430\u0441\u043E\u0432",
+        "\u0417\u0430\u0449\u0438\u0442\u0430": "IP67"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 8900
+    },
+    {
+      "id": "p6",
+      "name": "\u041A\u043E\u0444\u0435\u043C\u043E\u043B\u043A\u0430 Manual 01",
+      "brand": "Timemore",
+      "category": "\u0414\u043B\u044F \u0434\u043E\u043C\u0430",
+      "productType": "\u041A\u043E\u0444\u0435\u043C\u043E\u043B\u043A\u0430",
+      "price": 7200,
+      "stock": 20,
+      "image": "photo-1495474472287-4d71bcdd2085",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 4.6,
+      "reviewCount": 38,
+      "description": "\u0420\u0443\u0447\u043D\u0430\u044F \u043A\u043E\u0444\u0435\u043C\u043E\u043B\u043A\u0430 \u0441 \u0440\u043E\u0432\u043D\u044B\u043C \u043F\u043E\u043C\u043E\u043B\u043E\u043C \u0438 \u043F\u043B\u0430\u0432\u043D\u043E\u0439 \u0440\u0435\u0433\u0443\u043B\u0438\u0440\u043E\u0432\u043A\u043E\u0439. \u0423\u0434\u043E\u0431\u043D\u044B\u0439 \u0444\u043E\u0440\u043C\u0430\u0442 \u0434\u043B\u044F \u0434\u043E\u043C\u0430\u0448\u043D\u0435\u0433\u043E \u0440\u0438\u0442\u0443\u0430\u043B\u0430 \u0438 \u043F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0439.",
+      "specs": {
+        "\u0416\u0435\u0440\u043D\u043E\u0432\u0430": "\u0421\u0442\u0430\u043B\u044C, 38 \u043C\u043C",
+        "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430": "24 \u0443\u0440\u043E\u0432\u043D\u044F",
+        "\u0412\u0435\u0441": "430 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 7200
+    },
+    {
+      "id": "p7",
+      "name": "\u0420\u044E\u043A\u0437\u0430\u043A Daypack 18",
+      "brand": "Topo Designs",
+      "category": "\u0410\u043A\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044B",
+      "productType": "\u0420\u044E\u043A\u0437\u0430\u043A",
+      "price": 11500,
+      "stock": 17,
+      "image": "photo-1553062407-98eeb64c6a62",
+      "color": "\u041E\u043B\u0438\u0432\u043A\u043E\u0432\u044B\u0439",
+      "rating": 4.7,
+      "reviewCount": 61,
+      "description": "\u0413\u043E\u0440\u043E\u0434\u0441\u043A\u043E\u0439 \u0440\u044E\u043A\u0437\u0430\u043A \u0441 \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u044B\u043C \u043E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u0435\u043C \u0434\u043B\u044F \u043D\u043E\u0443\u0442\u0431\u0443\u043A\u0430, \u0448\u0438\u0440\u043E\u043A\u0438\u043C\u0438 \u043B\u044F\u043C\u043A\u0430\u043C\u0438 \u0438 \u0443\u0434\u043E\u0431\u043D\u044B\u043C \u0432\u043D\u0435\u0448\u043D\u0438\u043C \u043A\u0430\u0440\u043C\u0430\u043D\u043E\u043C. \u0412\u043E\u0434\u043E\u043E\u0442\u0442\u0430\u043B\u043A\u0438\u0432\u0430\u044E\u0449\u0430\u044F \u0442\u043A\u0430\u043D\u044C \u0434\u0435\u0440\u0436\u0438\u0442 \u0444\u043E\u0440\u043C\u0443.",
+      "specs": {
+        "\u041E\u0431\u044A\u0451\u043C": "18 \u043B",
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041F\u0435\u0440\u0435\u0440\u0430\u0431\u043E\u0442\u0430\u043D\u043D\u044B\u0439 \u043D\u0435\u0439\u043B\u043E\u043D",
+        "\u041D\u043E\u0443\u0442\u0431\u0443\u043A": "\u0434\u043E 15 \u0434\u044E\u0439\u043C\u043E\u0432"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 11500
+    },
+    {
+      "id": "p8",
+      "name": "\u041D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430 Arc",
+      "brand": "Anglepoise",
+      "category": "\u0414\u043B\u044F \u0434\u043E\u043C\u0430",
+      "productType": "\u041D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430",
+      "price": 9800,
+      "stock": 0,
+      "image": "photo-1507473885765-e6ed057f782c",
+      "color": "\u0428\u0430\u043B\u0444\u0435\u0439",
+      "rating": 4.9,
+      "reviewCount": 27,
+      "description": "\u0420\u0435\u0433\u0443\u043B\u0438\u0440\u0443\u0435\u043C\u0430\u044F \u043B\u0430\u043C\u043F\u0430 \u0441 \u043C\u044F\u0433\u043A\u0438\u043C \u0441\u0432\u0435\u0442\u043E\u043C \u0434\u043B\u044F \u0447\u0442\u0435\u043D\u0438\u044F \u0438 \u0440\u0430\u0431\u043E\u0442\u044B. \u0423\u0441\u0442\u043E\u0439\u0447\u0438\u0432\u0430\u044F \u043E\u0441\u043D\u043E\u0432\u0430, \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u043D\u044B\u0439 \u043F\u043B\u0430\u0444\u043E\u043D \u0438 \u043B\u0430\u043A\u043E\u043D\u0438\u0447\u043D\u044B\u0439 \u0441\u0438\u043B\u0443\u044D\u0442.",
+      "specs": {
+        "\u0426\u043E\u043A\u043E\u043B\u044C": "E27",
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u0410\u043B\u044E\u043C\u0438\u043D\u0438\u0439",
+        "\u041A\u0430\u0431\u0435\u043B\u044C": "2 \u043C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 9800
+    },
+    {
+      "id": "p9",
+      "name": "\u041F\u043B\u0430\u043D\u0448\u0435\u0442 Note Air",
+      "brand": "Boox",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041F\u043B\u0430\u043D\u0448\u0435\u0442",
+      "price": 36900,
+      "stock": 20,
+      "image": "photo-1544244015-0df4b3ffc6b0",
+      "color": "\u0421\u0435\u0440\u044B\u0439",
+      "rating": 4.8,
+      "reviewCount": 34,
+      "description": "\u0422\u043E\u043D\u043A\u0438\u0439 \u043F\u043B\u0430\u043D\u0448\u0435\u0442 \u0434\u043B\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A \u0438 \u0447\u0442\u0435\u043D\u0438\u044F \u0441 \u044D\u043A\u0440\u0430\u043D\u043E\u043C, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u043A\u043E\u043C\u0444\u043E\u0440\u0442\u0435\u043D \u0434\u043B\u044F \u0433\u043B\u0430\u0437.",
+      "specs": {
+        "\u042D\u043A\u0440\u0430\u043D": "10,3 \u0434\u044E\u0439\u043C\u0430 E-Ink",
+        "\u041F\u0430\u043C\u044F\u0442\u044C": "64 \u0413\u0411"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 36900
+    },
+    {
+      "id": "p10",
+      "name": "\u041A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 MX Keys Mini",
+      "brand": "Logitech",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+      "price": 10990,
+      "stock": 20,
+      "image": "photo-1587829741301-dc798b83add3",
+      "color": "\u0413\u0440\u0430\u0444\u0438\u0442",
+      "rating": 4.7,
+      "reviewCount": 92,
+      "description": "\u041A\u043E\u043C\u043F\u0430\u043A\u0442\u043D\u0430\u044F \u0431\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u0430\u044F \u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 \u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430 \u0438 \u043C\u043E\u0431\u0438\u043B\u044C\u043D\u043E\u0433\u043E \u043E\u0444\u0438\u0441\u0430.",
+      "specs": {
+        "\u0424\u043E\u0440\u043C\u0430\u0442": "\u041A\u043E\u043C\u043F\u0430\u043A\u0442\u043D\u0430\u044F",
+        "\u041C\u0435\u0445\u0430\u043D\u0438\u0437\u043C": "\u041D\u043E\u0436\u043D\u0438\u0447\u043D\u044B\u0435 \u043A\u043B\u0430\u0432\u0438\u0448\u0438; \u0445\u043E\u0434 1,8 \u043C\u043C",
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth Low Energy; \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u043E\u0441\u0442\u044C \u0441 Logi Bolt",
+        "\u041F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u0430": "\u0415\u0441\u0442\u044C",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 10 \u0434\u043D\u0435\u0439 \u0441 \u043F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u043E\u0439; \u0434\u043E 5 \u043C\u0435\u0441\u044F\u0446\u0435\u0432 \u0431\u0435\u0437 \u043F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u0438",
+        "\u0414\u0430\u043B\u044C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 10 \u043C",
+        "\u0417\u0430\u0440\u044F\u0434\u043A\u0430": "USB-A \u2014 USB-C",
+        "\u0420\u0430\u0437\u043C\u0435\u0440\u044B": "295,99 \u00D7 131,95 \u00D7 20,97 \u043C\u043C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 10990
+    },
+    {
+      "id": "p11",
+      "name": "\u041A\u0443\u0440\u0442\u043A\u0430 Lightweight Shell",
+      "brand": "Patagonia",
+      "category": "\u041E\u0434\u0435\u0436\u0434\u0430",
+      "productType": "\u041A\u0443\u0440\u0442\u043A\u0430",
+      "price": 18900,
+      "stock": 20,
+      "image": "photo-1551488831-00ddcb6c6bd3",
+      "color": "\u0422\u0451\u043C\u043D\u043E-\u0441\u0438\u043D\u0438\u0439",
+      "rating": 4.6,
+      "reviewCount": 28,
+      "description": "\u041B\u0451\u0433\u043A\u0430\u044F \u0432\u0435\u0442\u0440\u043E\u0432\u043A\u0430 \u0434\u043B\u044F \u043F\u0435\u0440\u0435\u043C\u0435\u043D\u0447\u0438\u0432\u043E\u0439 \u043F\u043E\u0433\u043E\u0434\u044B \u0438 \u0433\u043E\u0440\u043E\u0434\u0441\u043A\u0438\u0445 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u043E\u0432.",
+      "specs": {
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041F\u0435\u0440\u0435\u0440\u0430\u0431\u043E\u0442\u0430\u043D\u043D\u044B\u0439 \u043D\u0435\u0439\u043B\u043E\u043D",
+        "\u0417\u0430\u0449\u0438\u0442\u0430": "\u0412\u0435\u0442\u0440\u043E\u0437\u0430\u0449\u0438\u0442\u0430"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 18900
+    },
+    {
+      "id": "p12",
+      "name": "\u0424\u043B\u044F\u0433\u0430 Trail 750",
+      "brand": "Hydro Flask",
+      "category": "\u041F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u044F",
+      "productType": "\u0411\u0443\u0442\u044B\u043B\u043A\u0430",
+      "price": 4900,
+      "stock": 20,
+      "image": "photo-1602143407151-7111542de6e8",
+      "color": "\u041E\u043B\u0438\u0432\u043A\u043E\u0432\u044B\u0439",
+      "rating": 4.8,
+      "reviewCount": 47,
+      "description": "\u041D\u0430\u0434\u0451\u0436\u043D\u0430\u044F \u0442\u0435\u0440\u043C\u043E\u0431\u0443\u0442\u044B\u043B\u043A\u0430 \u0434\u043B\u044F \u043F\u0440\u043E\u0433\u0443\u043B\u043E\u043A, \u043F\u043E\u0435\u0437\u0434\u043E\u043A \u0438 \u0434\u043E\u043B\u0433\u0438\u0445 \u0440\u0430\u0431\u043E\u0447\u0438\u0445 \u0434\u043D\u0435\u0439.",
+      "specs": {
+        "\u041E\u0431\u044A\u0451\u043C": "750 \u043C\u043B",
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041D\u0435\u0440\u0436\u0430\u0432\u0435\u044E\u0449\u0430\u044F \u0441\u0442\u0430\u043B\u044C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 4900
+    },
+    {
+      "id": "p13",
+      "name": "\u041A\u0440\u0435\u0441\u043B\u043E Lounge 01",
+      "brand": "HAY",
+      "category": "\u0414\u043B\u044F \u0434\u043E\u043C\u0430",
+      "productType": "\u041A\u0440\u0435\u0441\u043B\u043E",
+      "price": 48900,
+      "stock": 20,
+      "image": "photo-1586023492125-27b2c045efd7",
+      "color": "\u041F\u0435\u0441\u043E\u0447\u043D\u044B\u0439",
+      "rating": 4.9,
+      "reviewCount": 19,
+      "description": "\u041A\u043E\u043C\u0444\u043E\u0440\u0442\u043D\u043E\u0435 \u043A\u0440\u0435\u0441\u043B\u043E \u0441 \u0432\u044B\u0440\u0430\u0437\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u043C \u0441\u0438\u043B\u0443\u044D\u0442\u043E\u043C \u0434\u043B\u044F \u0447\u0442\u0435\u043D\u0438\u044F \u0438 \u043E\u0442\u0434\u044B\u0445\u0430.",
+      "specs": {
+        "\u041A\u0430\u0440\u043A\u0430\u0441": "\u041C\u0430\u0441\u0441\u0438\u0432 \u0434\u0435\u0440\u0435\u0432\u0430",
+        "\u041E\u0431\u0438\u0432\u043A\u0430": "\u0422\u0435\u043A\u0441\u0442\u0438\u043B\u044C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 48900
+    },
+    {
+      "id": "p14",
+      "name": "\u041A\u0430\u0441\u0442\u0440\u044E\u043B\u044F Nordic 3 \u043B",
+      "brand": "Fissler",
+      "category": "\u0414\u043B\u044F \u0434\u043E\u043C\u0430",
+      "productType": "\u041A\u0430\u0441\u0442\u0440\u044E\u043B\u044F",
+      "price": 15900,
+      "stock": 20,
+      "image": "photo-1556911220-e15b29be8c8f",
+      "color": "\u0421\u0442\u0430\u043B\u044C\u043D\u043E\u0439",
+      "rating": 4.7,
+      "reviewCount": 31,
+      "description": "\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0430\u043B\u044C\u043D\u0430\u044F \u043A\u0430\u0441\u0442\u0440\u044E\u043B\u044F \u0441 \u0440\u0430\u0432\u043D\u043E\u043C\u0435\u0440\u043D\u044B\u043C \u043D\u0430\u0433\u0440\u0435\u0432\u043E\u043C \u0438 \u0443\u0434\u043E\u0431\u043D\u043E\u0439 \u043A\u0440\u044B\u0448\u043A\u043E\u0439.",
+      "specs": {
+        "\u041E\u0431\u044A\u0451\u043C": "3 \u043B",
+        "\u0421\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u043E\u0441\u0442\u044C": "\u0412\u0441\u0435 \u043F\u043B\u0438\u0442\u044B"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 15900
+    },
+    {
+      "id": "p15",
+      "name": "\u041A\u043E\u0436\u0430\u043D\u044B\u0439 \u0440\u0435\u043C\u0435\u043D\u044C Classic",
+      "brand": "Anderson\u0027s",
+      "category": "\u0410\u043A\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044B",
+      "productType": "\u0420\u0435\u043C\u0435\u043D\u044C",
+      "price": 8900,
+      "stock": 20,
+      "image": "photo-1624222247344-550fb60583dc",
+      "color": "\u041A\u043E\u0440\u0438\u0447\u043D\u0435\u0432\u044B\u0439",
+      "rating": 4.5,
+      "reviewCount": 16,
+      "description": "\u041B\u0430\u043A\u043E\u043D\u0438\u0447\u043D\u044B\u0439 \u0440\u0435\u043C\u0435\u043D\u044C \u0438\u0437 \u0433\u043B\u0430\u0434\u043A\u043E\u0439 \u043A\u043E\u0436\u0438 \u0441 \u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0430\u043B\u044C\u043D\u043E\u0439 \u043C\u0435\u0442\u0430\u043B\u043B\u0438\u0447\u0435\u0441\u043A\u043E\u0439 \u043F\u0440\u044F\u0436\u043A\u043E\u0439.",
+      "specs": {
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041D\u0430\u0442\u0443\u0440\u0430\u043B\u044C\u043D\u0430\u044F \u043A\u043E\u0436\u0430",
+        "\u0428\u0438\u0440\u0438\u043D\u0430": "35 \u043C\u043C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 8900
+    },
+    {
+      "id": "p16",
+      "name": "\u0421\u043E\u043B\u043D\u0446\u0435\u0437\u0430\u0449\u0438\u0442\u043D\u044B\u0435 \u043E\u0447\u043A\u0438 Frame 02",
+      "brand": "Persol",
+      "category": "\u0410\u043A\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044B",
+      "productType": "\u0421\u043E\u043B\u043D\u0446\u0435\u0437\u0430\u0449\u0438\u0442\u043D\u044B\u0435 \u043E\u0447\u043A\u0438",
+      "price": 21900,
+      "stock": 20,
+      "image": "photo-1511499767150-a48a237f0083",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 4.8,
+      "reviewCount": 22,
+      "description": "\u041A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u043E\u0447\u043A\u0438 \u0441 \u043F\u043E\u043B\u044F\u0440\u0438\u0437\u0430\u0446\u0438\u0435\u0439 \u0438 \u043B\u0451\u0433\u043A\u043E\u0439 \u0430\u0446\u0435\u0442\u0430\u0442\u043D\u043E\u0439 \u043E\u043F\u0440\u0430\u0432\u043E\u0439.",
+      "specs": {
+        "\u041B\u0438\u043D\u0437\u044B": "\u041F\u043E\u043B\u044F\u0440\u0438\u0437\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0435",
+        "\u041E\u043F\u0440\u0430\u0432\u0430": "\u0410\u0446\u0435\u0442\u0430\u0442"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 21900
+    },
+    {
+      "id": "p17",
+      "name": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 WH-1000XM5",
+      "brand": "Sony",
+      "category": "\u0410\u0443\u0434\u0438\u043E",
+      "productType": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438",
+      "price": 12990,
+      "stock": 20,
+      "image": "https://majorhifi.com/wp-content/uploads/Sony-WH-1000XM5-1-1024x768.jpg",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u041F\u043E\u043B\u043D\u043E\u0440\u0430\u0437\u043C\u0435\u0440\u043D\u044B\u0435 \u0431\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u044B\u0435 \u043D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 Sony \u0441 \u0430\u043A\u0442\u0438\u0432\u043D\u044B\u043C \u0448\u0443\u043C\u043E\u043F\u043E\u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435\u043C, Bluetooth 5.2 \u0438 \u0434\u043B\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u043C \u0432\u0440\u0435\u043C\u0435\u043D\u0435\u043C \u0440\u0430\u0431\u043E\u0442\u044B.",
+      "specs": {
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth 5.2 / USB-C",
+        "\u0428\u0443\u043C\u043E\u043F\u043E\u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435": "\u0410\u043A\u0442\u0438\u0432\u043D\u043E\u0435",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 30 \u0447\u0430\u0441\u043E\u0432 \u0441 ANC, \u0434\u043E 40 \u0431\u0435\u0437 ANC",
+        "\u0412\u0435\u0441": "\u043E\u043A\u043E\u043B\u043E 250 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 12990
+    },
+    {
+      "id": "p18",
+      "name": "\u041F\u043E\u0440\u0442\u0430\u0442\u0438\u0432\u043D\u0430\u044F \u043A\u043E\u043B\u043E\u043D\u043A\u0430 Flip 6",
+      "brand": "JBL",
+      "category": "\u0410\u0443\u0434\u0438\u043E",
+      "productType": "\u041A\u043E\u043B\u043E\u043D\u043A\u0430",
+      "price": 7990,
+      "stock": 20,
+      "image": "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf3a971a9/1_JBL_FLIP6_HERO_BLUE_29399_x1.png?sw=535\u0026sh=535",
+      "color": "\u0421\u0438\u043D\u0438\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u041F\u043E\u0440\u0442\u0430\u0442\u0438\u0432\u043D\u0430\u044F Bluetooth-\u043A\u043E\u043B\u043E\u043D\u043A\u0430 JBL Flip 6 \u0441 \u0437\u0430\u0449\u0438\u0442\u043E\u0439 IP67 \u0438 \u0430\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C\u044E \u0434\u043E 12 \u0447\u0430\u0441\u043E\u0432.",
+      "specs": {
+        "\u041C\u043E\u0449\u043D\u043E\u0441\u0442\u044C": "30 \u0412\u0442",
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth 5.1",
+        "\u0417\u0430\u0449\u0438\u0442\u0430": "IP67",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 12 \u0447\u0430\u0441\u043E\u0432",
+        "\u0412\u0435\u0441": "0,55 \u043A\u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 7990
+    },
+    {
+      "id": "p19",
+      "name": "\u041A\u0430\u043C\u0435\u0440\u0430 ZV-E10 II",
+      "brand": "Sony",
+      "category": "\u0424\u043E\u0442\u043E",
+      "productType": "\u041A\u0430\u043C\u0435\u0440\u0430",
+      "price": 29990,
+      "stock": 20,
+      "image": "https://d1ncau8tqf99kp.cloudfront.net/converted/120983_original_local_1200x1050_v3_converted.webp",
+      "color": "\u0411\u0435\u043B\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0437\u0437\u0435\u0440\u043A\u0430\u043B\u044C\u043D\u0430\u044F \u043A\u0430\u043C\u0435\u0440\u0430 Sony ZV-E10 II \u0441 APS-C \u0441\u0435\u043D\u0441\u043E\u0440\u043E\u043C, \u0431\u0430\u0439\u043E\u043D\u0435\u0442\u043E\u043C Sony E \u0438 \u0437\u0430\u043F\u0438\u0441\u044C\u044E \u0432\u0438\u0434\u0435\u043E \u0434\u043E 4K/60p.",
+      "specs": {
+        "\u041C\u0430\u0442\u0440\u0438\u0446\u0430": "APS-C Exmor R CMOS, \u043E\u043A\u043E\u043B\u043E 26 \u041C\u043F",
+        "\u0411\u0430\u0439\u043E\u043D\u0435\u0442": "Sony E-mount",
+        "\u0412\u0438\u0434\u0435\u043E": "\u0434\u043E 4K/60p"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 29990
+    },
+    {
+      "id": "p20",
+      "name": "\u041C\u043E\u043D\u0438\u0442\u043E\u0440 UltraSharp U2724D",
+      "brand": "Dell",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041C\u043E\u043D\u0438\u0442\u043E\u0440",
+      "price": 28990,
+      "stock": 20,
+      "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/peripherals/monitors/u-series/u2724d/media-gallery/monitor-ultrasharp-u2724d-qhd-gy-gallery-1.psd?fmt=png-alpha\u0026pscan=auto\u0026scl=1\u0026hei=402\u0026wid=457\u0026qlt=100,0\u0026resMode=sharp2\u0026size=457,402",
+      "color": "\u0421\u0435\u0440\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "27-\u0434\u044E\u0439\u043C\u043E\u0432\u044B\u0439 \u043C\u043E\u043D\u0438\u0442\u043E\u0440 Dell UltraSharp \u0441 IPS Black, \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u0435\u043C QHD \u0438 \u0447\u0430\u0441\u0442\u043E\u0442\u043E\u0439 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F 120 \u0413\u0446.",
+      "specs": {
+        "\u0414\u0438\u0430\u0433\u043E\u043D\u0430\u043B\u044C": "27 \u0434\u044E\u0439\u043C\u043E\u0432",
+        "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u0435": "2560 \u00D7 1440",
+        "\u041C\u0430\u0442\u0440\u0438\u0446\u0430": "IPS Black",
+        "\u0427\u0430\u0441\u0442\u043E\u0442\u0430": "120 \u0413\u0446",
+        "\u041A\u043E\u043D\u0442\u0440\u0430\u0441\u0442\u043D\u043E\u0441\u0442\u044C": "2000:1"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 28990
+    },
+    {
+      "id": "p21",
+      "name": "\u041A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 MX Keys S",
+      "brand": "Logitech",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430",
+      "price": 11990,
+      "stock": 20,
+      "image": "https://resource.logitech.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/keyboards/mx-keys-s/migration-assets-for-delorean-2025/gallery/mx-keys-s-top-view-black-us.png",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u0430\u044F \u043F\u043E\u043B\u043D\u043E\u0440\u0430\u0437\u043C\u0435\u0440\u043D\u0430\u044F \u043A\u043B\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 Logitech MX Keys S \u0441 \u043D\u043E\u0436\u043D\u0438\u0447\u043D\u044B\u043C\u0438 \u043A\u043B\u0430\u0432\u0438\u0448\u0430\u043C\u0438 \u0438 \u0438\u043D\u0442\u0435\u043B\u043B\u0435\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u043E\u0439 \u043F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u043E\u0439.",
+      "specs": {
+        "\u0424\u043E\u0440\u043C\u0430\u0442": "\u041F\u043E\u043B\u043D\u043E\u0440\u0430\u0437\u043C\u0435\u0440\u043D\u0430\u044F",
+        "\u041C\u0435\u0445\u0430\u043D\u0438\u0437\u043C": "\u041D\u043E\u0436\u043D\u0438\u0447\u043D\u044B\u0435 \u043A\u043B\u0430\u0432\u0438\u0448\u0438; \u0445\u043E\u0434 1,8 \u043C\u043C",
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth Low Energy / Logi Bolt",
+        "\u041F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u0430": "\u0415\u0441\u0442\u044C",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 5 \u043C\u0435\u0441\u044F\u0446\u0435\u0432 \u0431\u0435\u0437 \u043F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u0438; \u0437\u0430\u0432\u0438\u0441\u0438\u0442 \u043E\u0442 \u0443\u0441\u043B\u043E\u0432\u0438\u0439 \u043F\u0440\u0438 \u0432\u043A\u043B\u044E\u0447\u0451\u043D\u043D\u043E\u0439 \u043F\u043E\u0434\u0441\u0432\u0435\u0442\u043A\u0435",
+        "\u0414\u0430\u043B\u044C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 10 \u043C",
+        "\u0417\u0430\u0440\u044F\u0434\u043A\u0430": "USB-A \u2014 USB-C",
+        "\u0420\u0430\u0437\u043C\u0435\u0440\u044B": "430,2 \u00D7 131,63 \u00D7 20,5 \u043C\u043C",
+        "\u0412\u0435\u0441": "810 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 11990
+    },
+    {
+      "id": "p22",
+      "name": "\u041C\u044B\u0448\u044C DeathAdder V3 Pro",
+      "brand": "Razer",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041C\u044B\u0448\u044C",
+      "price": 35990,
+      "stock": 20,
+      "image": "https://assets2.razerzone.com/images/pnx.assets/0e80e38b843acf6f0b5b237456108a2d/razer-deathadder-v3-pro-hero-mobile.webp",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u0430\u044F \u0438\u0433\u0440\u043E\u0432\u0430\u044F \u043C\u044B\u0448\u044C Razer DeathAdder V3 Pro \u0441 \u0441\u0435\u043D\u0441\u043E\u0440\u043E\u043C Focus Pro 30K \u0438 \u0430\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C\u044E \u0434\u043E 90 \u0447\u0430\u0441\u043E\u0432.",
+      "specs": {
+        "\u0421\u0435\u043D\u0441\u043E\u0440": "Focus Pro 30K",
+        "\u041C\u0430\u043A\u0441\u0438\u043C\u0430\u043B\u044C\u043D\u043E\u0435 DPI": "\u0434\u043E 30 000",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 90 \u0447\u0430\u0441\u043E\u0432",
+        "\u0427\u0430\u0441\u0442\u043E\u0442\u0430 \u043E\u043F\u0440\u043E\u0441\u0430": "1000 \u0413\u0446",
+        "\u0412\u0435\u0441": "63 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 35990
+    },
+    {
+      "id": "p23",
+      "name": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 Tune 770NC",
+      "brand": "JBL",
+      "category": "\u0410\u0443\u0434\u0438\u043E",
+      "productType": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438",
+      "price": 6490,
+      "stock": 20,
+      "image": "https://th.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwce77a3ce/pdp/JBL_Tune_770NC_Lifestyle_Image_02_904x560.png",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u044B\u0435 \u043D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 JBL Tune 770NC \u0441 \u0430\u0434\u0430\u043F\u0442\u0438\u0432\u043D\u044B\u043C \u0448\u0443\u043C\u043E\u043F\u043E\u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435\u043C, Bluetooth 5.3 \u0438 \u0434\u043B\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0439 \u0430\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C\u044E.",
+      "specs": {
+        "\u0414\u0440\u0430\u0439\u0432\u0435\u0440\u044B": "40 \u043C\u043C",
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth 5.3",
+        "\u0428\u0443\u043C\u043E\u043F\u043E\u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435": "\u0410\u0434\u0430\u043F\u0442\u0438\u0432\u043D\u043E\u0435",
+        "\u0410\u0432\u0442\u043E\u043D\u043E\u043C\u043D\u043E\u0441\u0442\u044C": "\u0434\u043E 70 \u0447\u0430\u0441\u043E\u0432 \u0431\u0435\u0437 ANC, \u0434\u043E 44 \u0441 ANC",
+        "\u0412\u0435\u0441": "232 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 6490
+    },
+    {
+      "id": "p24",
+      "name": "\u041A\u0430\u043C\u0435\u0440\u0430 Alpha A6400",
+      "brand": "Sony",
+      "category": "\u0424\u043E\u0442\u043E",
+      "productType": "\u041A\u0430\u043C\u0435\u0440\u0430",
+      "price": 64990,
+      "stock": 12,
+      "image": "https://d1ncau8tqf99kp.cloudfront.net/converted/120983_original_local_1200x1050_v3_converted.webp",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0437\u0437\u0435\u0440\u043A\u0430\u043B\u044C\u043D\u0430\u044F \u043A\u0430\u043C\u0435\u0440\u0430 Sony \u0444\u043E\u0440\u043C\u0430\u0442\u0430 APS-C \u0434\u043B\u044F \u0444\u043E\u0442\u043E \u0438 \u0432\u0438\u0434\u0435\u043E \u0441 \u0431\u0430\u0439\u043E\u043D\u0435\u0442\u043E\u043C E \u0438 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u043E\u0439 \u0437\u0430\u043F\u0438\u0441\u0438 4K.",
+      "specs": {
+        "\u041C\u0430\u0442\u0440\u0438\u0446\u0430": "APS-C Exmor CMOS, 24,2 \u041C\u043F",
+        "\u0412\u0438\u0434\u0435\u043E\u0437\u0430\u043F\u0438\u0441\u044C": "4K / 30p",
+        "\u0411\u0430\u0439\u043E\u043D\u0435\u0442": "Sony E-mount",
+        "\u0412\u0435\u0441": "\u043E\u043A\u043E\u043B\u043E 403 \u0433"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 64990
+    },
+    {
+      "id": "p25",
+      "name": "\u041C\u044B\u0448\u044C MX Master 3S",
+      "brand": "Logitech",
+      "category": "\u0413\u0430\u0434\u0436\u0435\u0442\u044B",
+      "productType": "\u041C\u044B\u0448\u044C",
+      "price": 8990,
+      "stock": 8,
+      "image": "https://resource.logitech.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-3s/gallery/mx-master-3s-mouse-top-side-view-black.png?v=1",
+      "color": "\u0413\u0440\u0430\u0444\u0438\u0442",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u042D\u0440\u0433\u043E\u043D\u043E\u043C\u0438\u0447\u043D\u0430\u044F \u0431\u0435\u0441\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u0430\u044F \u043C\u044B\u0448\u044C Logitech \u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0447\u0435\u0433\u043E \u0441\u0442\u043E\u043B\u0430 \u0441 \u0441\u0435\u043D\u0441\u043E\u0440\u043E\u043C \u0432\u044B\u0441\u043E\u043A\u043E\u0439 \u0442\u043E\u0447\u043D\u043E\u0441\u0442\u0438 \u0438 \u0442\u0438\u0445\u0438\u043C\u0438 \u043F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0430\u0442\u0435\u043B\u044F\u043C\u0438.",
+      "specs": {
+        "\u0421\u0435\u043D\u0441\u043E\u0440": "Darkfield, \u0434\u043E 8000 DPI",
+        "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435": "Bluetooth / Logi Bolt",
+        "\u0423\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0430": "\u0414\u043E 3 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432",
+        "\u0417\u0430\u0440\u044F\u0434\u043A\u0430": "USB-C"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 8990
+    },
+    {
+      "id": "p26",
+      "name": "\u041D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430 Type 75",
+      "brand": "Anglepoise",
+      "category": "\u0414\u043B\u044F \u0434\u043E\u043C\u0430",
+      "productType": "\u041D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430",
+      "price": 14990,
+      "stock": 2,
+      "image": "photo-1507473885765-e6ed057f782c",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0420\u0435\u0433\u0443\u043B\u0438\u0440\u0443\u0435\u043C\u0430\u044F \u043D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430 Anglepoise Type 75 \u0441 \u0445\u0430\u0440\u0430\u043A\u0442\u0435\u0440\u043D\u043E\u0439 \u043F\u0440\u0443\u0436\u0438\u043D\u043D\u043E\u0439 \u043A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u0435\u0439 \u0434\u043B\u044F \u0440\u0430\u0431\u043E\u0447\u0435\u0433\u043E \u043C\u0435\u0441\u0442\u0430.",
+      "specs": {
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u0410\u043B\u044E\u043C\u0438\u043D\u0438\u0439",
+        "\u0426\u043E\u043A\u043E\u043B\u044C": "E27",
+        "\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F": "\u041F\u0440\u0443\u0436\u0438\u043D\u043D\u044B\u0439 \u0431\u0430\u043B\u0430\u043D\u0441",
+        "\u0420\u0435\u0433\u0443\u043B\u0438\u0440\u043E\u0432\u043A\u0430": "\u041D\u0430\u043A\u043B\u043E\u043D \u0438 \u043F\u043E\u0432\u043E\u0440\u043E\u0442"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 10493
+    },
+    {
+      "id": "p27",
+      "name": "\u0420\u044E\u043A\u0437\u0430\u043A Rover Pack Classic",
+      "brand": "Topo Designs",
+      "category": "\u0410\u043A\u0441\u0435\u0441\u0441\u0443\u0430\u0440\u044B",
+      "productType": "\u0420\u044E\u043A\u0437\u0430\u043A",
+      "price": 9990,
+      "stock": 1,
+      "image": "photo-1553062407-98eeb64c6a62",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0413\u043E\u0440\u043E\u0434\u0441\u043A\u043E\u0439 \u0440\u044E\u043A\u0437\u0430\u043A Topo Designs \u0441 \u043E\u0441\u043D\u043E\u0432\u043D\u044B\u043C \u043E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u0435\u043C, \u0432\u043D\u0435\u0448\u043D\u0438\u043C \u043A\u0430\u0440\u043C\u0430\u043D\u043E\u043C \u0438 \u043E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u0435\u043C \u0434\u043B\u044F \u043D\u043E\u0443\u0442\u0431\u0443\u043A\u0430.",
+      "specs": {
+        "\u041E\u0431\u044A\u0451\u043C": "20 \u043B",
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041F\u0435\u0440\u0435\u0440\u0430\u0431\u043E\u0442\u0430\u043D\u043D\u044B\u0439 \u043D\u0435\u0439\u043B\u043E\u043D",
+        "\u041D\u043E\u0443\u0442\u0431\u0443\u043A": "\u0434\u043E 15 \u0434\u044E\u0439\u043C\u043E\u0432",
+        "\u041E\u0442\u0434\u0435\u043B\u0435\u043D\u0438\u044F": "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0435 \u0438 \u0432\u043D\u0435\u0448\u043D\u0438\u0435 \u043A\u0430\u0440\u043C\u0430\u043D\u044B"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 6993
+    },
+    {
+      "id": "p28",
+      "name": "\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438 Pegasus 41",
+      "brand": "Nike",
+      "category": "\u0421\u043F\u043E\u0440\u0442",
+      "productType": "\u041A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438",
+      "price": 11990,
+      "stock": 10,
+      "image": "photo-1542291026-7eec264c27ff",
+      "color": "\u041A\u0440\u0430\u0441\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0411\u0435\u0433\u043E\u0432\u044B\u0435 \u043A\u0440\u043E\u0441\u0441\u043E\u0432\u043A\u0438 Nike \u0441 \u0443\u043F\u0440\u0443\u0433\u043E\u0439 \u0430\u043C\u043E\u0440\u0442\u0438\u0437\u0430\u0446\u0438\u0435\u0439 \u0434\u043B\u044F \u0433\u043E\u0440\u043E\u0434\u0441\u043A\u0438\u0445 \u0442\u0440\u0435\u043D\u0438\u0440\u043E\u0432\u043E\u043A \u0438 \u0435\u0436\u0435\u0434\u043D\u0435\u0432\u043D\u044B\u0445 \u043F\u0440\u043E\u0431\u0435\u0436\u0435\u043A.",
+      "specs": {
+        "\u0412\u0435\u0440\u0445": "\u0421\u0435\u0442\u043A\u0430",
+        "\u041F\u043E\u0434\u043E\u0448\u0432\u0430": "\u0420\u0435\u0437\u0438\u043D\u0430 \u0438 \u043F\u0435\u043D\u043E\u043C\u0430\u0442\u0435\u0440\u0438\u0430\u043B",
+        "\u0410\u043C\u043E\u0440\u0442\u0438\u0437\u0430\u0446\u0438\u044F": "\u0414\u043B\u044F \u0431\u0435\u0433\u0430 \u043F\u043E \u0430\u0441\u0444\u0430\u043B\u044C\u0442\u0443",
+        "\u0420\u0430\u0437\u043C\u0435\u0440\u044B": "36\u201346"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 11990
+    },
+    {
+      "id": "p29",
+      "name": "\u041A\u0443\u0440\u0442\u043A\u0430 Houdini",
+      "brand": "Patagonia",
+      "category": "\u041E\u0434\u0435\u0436\u0434\u0430",
+      "productType": "\u041A\u0443\u0440\u0442\u043A\u0430",
+      "price": 9990,
+      "stock": 0,
+      "image": "photo-1551488831-00ddcb6c6bd3",
+      "color": "\u0427\u0451\u0440\u043D\u044B\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u041B\u0451\u0433\u043A\u0430\u044F \u0432\u0435\u0442\u0440\u043E\u0437\u0430\u0449\u0438\u0442\u043D\u0430\u044F \u043A\u0443\u0440\u0442\u043A\u0430 Patagonia, \u043A\u043E\u0442\u043E\u0440\u0443\u044E \u0443\u0434\u043E\u0431\u043D\u043E \u0441\u043B\u043E\u0436\u0438\u0442\u044C \u0438 \u0432\u0437\u044F\u0442\u044C \u0441 \u0441\u043E\u0431\u043E\u0439 \u0432 \u043F\u043E\u0435\u0437\u0434\u043A\u0443.",
+      "specs": {
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041F\u0435\u0440\u0435\u0440\u0430\u0431\u043E\u0442\u0430\u043D\u043D\u044B\u0439 \u043D\u0435\u0439\u043B\u043E\u043D",
+        "\u0417\u0430\u0449\u0438\u0442\u0430": "\u0412\u0435\u0442\u0440\u043E\u0437\u0430\u0449\u0438\u0442\u0430",
+        "\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0446\u0438\u044F": "\u0421\u043A\u043B\u0430\u0434\u043D\u0430\u044F",
+        "\u0412\u0435\u0441": "\u041B\u0451\u0433\u043A\u0430\u044F"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 9990
+    },
+    {
+      "id": "p30",
+      "name": "\u0411\u0443\u0442\u044B\u043B\u043A\u0430 Standard Mouth 24 oz",
+      "brand": "Hydro Flask",
+      "category": "\u041F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u044F",
+      "productType": "\u0411\u0443\u0442\u044B\u043B\u043A\u0430",
+      "price": 3990,
+      "stock": 15,
+      "image": "photo-1602143407151-7111542de6e8",
+      "color": "\u0421\u0438\u043D\u0438\u0439",
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "\u0422\u0435\u0440\u043C\u043E\u0431\u0443\u0442\u044B\u043B\u043A\u0430 Hydro Flask \u0441\u043E \u0441\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u043C \u0433\u043E\u0440\u043B\u043E\u043C \u0434\u043B\u044F \u0432\u043E\u0434\u044B \u0438 \u043D\u0430\u043F\u0438\u0442\u043A\u043E\u0432 \u0432 \u0434\u043E\u0440\u043E\u0433\u0435 \u0438\u043B\u0438 \u043D\u0430 \u043F\u0440\u043E\u0433\u0443\u043B\u043A\u0435.",
+      "specs": {
+        "\u041E\u0431\u044A\u0451\u043C": "710 \u043C\u043B / 24 oz",
+        "\u041C\u0430\u0442\u0435\u0440\u0438\u0430\u043B": "\u041D\u0435\u0440\u0436\u0430\u0432\u0435\u044E\u0449\u0430\u044F \u0441\u0442\u0430\u043B\u044C",
+        "\u0418\u0437\u043E\u043B\u044F\u0446\u0438\u044F": "\u0414\u0432\u0443\u0441\u0442\u0435\u043D\u043D\u0430\u044F \u0432\u0430\u043A\u0443\u0443\u043C\u043D\u0430\u044F",
+        "\u041A\u0440\u044B\u0448\u043A\u0430": "Standard Mouth"
+      },
+      "likedBy": [],
+      "reviews": [],
+      "currentPrice": 3990
+    }
+  ],
+  "orders": [
+    {
+      "id": "F-1A2357CFFEB",
+      "userId": "initial-customer",
+      "customerName": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+      "phone": "\u002B7 900 000-00-01",
+      "address": "\u043F\u043F\u043F\u043F\u043F\u043F\u0430\u043F\u043F\u043F\u0430\u0432\u043F\u043F\u0432\u0430",
+      "payment": "card",
+      "comment": "",
+      "status": "\u041F\u0435\u0440\u0435\u0434\u0430\u043D \u043A\u0443\u0440\u044C\u0435\u0440\u0443",
+      "items": [
+        {
+          "productId": "p1",
+          "name": "\u041D\u0430\u0443\u0448\u043D\u0438\u043A\u0438 Studio One",
+          "image": "photo-1505740420928-5e560c06d30e",
+          "quantity": 1,
+          "unitPrice": 18990
+        },
+        {
+          "productId": "p2",
+          "name": "\u041A\u0430\u043C\u0435\u0440\u0430 Pocket 40",
+          "image": "photo-1516035069371-29a1b244cc32",
+          "quantity": 1,
+          "unitPrice": 32900
+        }
+      ],
+      "total": 51890,
+      "createdAt": "2026-12-02T06:41:54.1554712+00:00"
+    },
+    {
+      "id": "F-1A21CCD2B68",
+      "userId": "initial-admin",
+      "customerName": "\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440",
+      "phone": "\u002B7 900 000-00-03",
+      "address": "\u0440\u0440\u0440\u043E\u043B\u0434\u0449\u043487\u043D",
+      "payment": "cash",
+      "comment": "",
+      "status": "\u041F\u0440\u0438\u043D\u044F\u0442",
+      "items": [
+        {
+          "productId": "p7",
+          "name": "\u0420\u044E\u043A\u0437\u0430\u043A Daypack 18",
+          "image": "photo-1553062407-98eeb64c6a62",
+          "quantity": 3,
+          "unitPrice": 11500
+        }
+      ],
+      "total": 34500,
+      "createdAt": "2026-11-27T11:38:57.7682591+00:00"
+    },
+    {
+      "id": "F-1A21CCC0A2E",
+      "userId": "initial-customer",
+      "customerName": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+      "phone": "\u002B7 900 000-00-01",
+      "address": "\u0430\u044B\u0432\u0430\u044B\u0430\u044B\u0432\u0430\u044B",
+      "payment": "card",
+      "comment": "",
+      "status": "\u041F\u0440\u0438\u043D\u044F\u0442",
+      "items": [
+        {
+          "productId": "p8",
+          "name": "\u041D\u0430\u0441\u0442\u043E\u043B\u044C\u043D\u0430\u044F \u043B\u0430\u043C\u043F\u0430 Arc",
+          "image": "photo-1507473885765-e6ed057f782c",
+          "quantity": 1,
+          "unitPrice": 6860
+        }
+      ],
+      "total": 6860,
+      "createdAt": "2026-11-27T11:37:43.7269676+00:00"
+    }
+  ],
+  "carts": {
+    "408b0be0-84d4-50a4-eab7-ec12c9440ee7": [
+      {
+        "productId": "p1",
+        "quantity": 1
+      }
+    ],
+    "b5f3d46c-58a7-dd13-5eac-92abc0d4618f": [
+      {
+        "productId": "p2",
+        "quantity": 1
+      }
+    ],
+    "291d3e38-a2a6-9610-bd01-10aa9bdf7c73": [
+      {
+        "productId": "p3",
+        "quantity": 1
+      }
+    ],
+    "initial-customer": [],
+    "initial-moderator": [],
+    "initial-admin": [],
+    "dd40f8f9-0686-d74c-baa2-784ee7390bc6": [
+      {
+        "productId": "p7",
+        "quantity": 3
+      }
+    ],
+    "667de75c-8cdc-3558-5efe-af9ddbe7ae21": [
+      {
+        "productId": "p7",
+        "quantity": 3
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "0ee5cf4864014edbb3d8add49e807d9a",
+      "roomId": "F-1A21CCC0A2E",
+      "userId": "initial-customer",
+      "name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+      "role": "customer",
+      "text": "\u044B\u0432\u0430\u044B\u0432\u0430\u044B\u0432\u0430\u044B",
+      "createdAt": "2026-11-27T11:37:48.6342749+00:00"
+    },
+    {
+      "id": "1525a7528a31459295d88d94a7762f44",
+      "roomId": "F-1A21C109595",
+      "userId": "initial-customer",
+      "name": "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044C",
+      "role": "customer",
+      "text": "\u044B\u0432\u0430\u044B\u0432\u0430",
+      "createdAt": "2026-11-27T11:37:51.4514693+00:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "5f0a53474e1c4ebd95f53ba0f1772890",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u041E\u0442\u043C\u0435\u043D\u0451\u043D",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-12-02T06:45:23.0553677+00:00"
+    },
+    {
+      "id": "68bb85a50bd64c2dafd6ba8a98f1cb24",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u0421\u043E\u0431\u0438\u0440\u0430\u0435\u0442\u0441\u044F",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-12-02T06:45:10.5595557+00:00"
+    },
+    {
+      "id": "7f8ba86f2ebe4fa684cc6a292b5f16fe",
+      "userId": "initial-customer",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A2357CFFEB: \u041F\u0435\u0440\u0435\u0434\u0430\u043D \u043A\u0443\u0440\u044C\u0435\u0440\u0443",
+      "orderId": "F-1A2357CFFEB",
+      "read": false,
+      "createdAt": "2026-12-02T06:45:06.624063+00:00"
+    },
+    {
+      "id": "bc7ff313171b48289213b521a3d86700",
+      "userId": "initial-customer",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A2357CFFEB: \u0421\u043E\u0431\u0438\u0440\u0430\u0435\u0442\u0441\u044F",
+      "orderId": "F-1A2357CFFEB",
+      "read": false,
+      "createdAt": "2026-12-02T06:44:59.9461713+00:00"
+    },
+    {
+      "id": "22703442b3f544e2b8f7b44668ab0575",
+      "userId": "initial-customer",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A2357CFFEB \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A2357CFFEB",
+      "read": false,
+      "createdAt": "2026-12-02T06:41:54.1565377+00:00"
+    },
+    {
+      "id": "996f8e5ec5404a829c5737f3b243684f",
+      "userId": "initial-admin",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A21CCD2B68 \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A21CCD2B68",
+      "read": false,
+      "createdAt": "2026-11-27T11:38:57.7682817+00:00"
+    },
+    {
+      "id": "b525686786e247a1918327c1cba8444c",
+      "userId": "initial-customer",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A21CCC0A2E \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A21CCC0A2E",
+      "read": false,
+      "createdAt": "2026-11-27T11:37:43.7284509+00:00"
+    },
+    {
+      "id": "7001472a1117446a9e4479d09274f3bc",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u041E\u0442\u043C\u0435\u043D\u0451\u043D",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-11-27T08:14:02.810232+00:00"
+    },
+    {
+      "id": "292e7a5584fe4bb88252e994c22d656f",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u0414\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-11-27T08:14:00.9302742+00:00"
+    },
+    {
+      "id": "31e1f37f558a4da0b6b49c85f1396da4",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u041F\u0435\u0440\u0435\u0434\u0430\u043D \u043A\u0443\u0440\u044C\u0435\u0440\u0443",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-11-27T08:13:57.5303127+00:00"
+    },
+    {
+      "id": "974d4c5cd1714386be9c2ced4c38cf7c",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A21C1106A9: \u0421\u043E\u0431\u0438\u0440\u0430\u0435\u0442\u0441\u044F",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-11-27T08:13:52.6916201+00:00"
+    },
+    {
+      "id": "1e9abab69b0a440181180c1568f2707c",
+      "userId": "initial-moderator",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A21C1106A9 \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A21C1106A9",
+      "read": false,
+      "createdAt": "2026-11-27T08:13:27.5936673+00:00"
+    },
+    {
+      "id": "3fb97c691b7646489ef6dd39d8486933",
+      "userId": "initial-customer",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A21C109595 \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A21C109595",
+      "read": false,
+      "createdAt": "2026-11-27T08:12:58.6469806+00:00"
+    },
+    {
+      "id": "6ea945c1d7b24ec2b3a15513198d9270",
+      "userId": "initial-customer",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A212E61E04: \u041F\u0435\u0440\u0435\u0434\u0430\u043D \u043A\u0443\u0440\u044C\u0435\u0440\u0443",
+      "orderId": "F-1A212E61E04",
+      "read": false,
+      "createdAt": "2026-11-25T14:06:15.2456567+00:00"
+    },
+    {
+      "id": "49dc3a8dd8a74b1c8b9acb36215efdb9",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A212F683B3: \u041E\u0442\u043C\u0435\u043D\u0451\u043D",
+      "orderId": "F-1A212F683B3",
+      "read": false,
+      "createdAt": "2026-11-25T14:06:07.3809664+00:00"
+    },
+    {
+      "id": "80f64a9a516e4a6f8b02148637190bae",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A212F683B3: \u0414\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D",
+      "orderId": "F-1A212F683B3",
+      "read": false,
+      "createdAt": "2026-11-25T14:06:03.9439403+00:00"
+    },
+    {
+      "id": "b29e7999254f43f5ae37eb47531c13f9",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A212F683B3: \u041F\u0435\u0440\u0435\u0434\u0430\u043D \u043A\u0443\u0440\u044C\u0435\u0440\u0443",
+      "orderId": "F-1A212F683B3",
+      "read": false,
+      "createdAt": "2026-11-25T14:06:00.6142777+00:00"
+    },
+    {
+      "id": "ce15b9f5229b46a8ac95ba5873664c8b",
+      "userId": "initial-moderator",
+      "title": "\u0421\u0442\u0430\u0442\u0443\u0441 \u0437\u0430\u043A\u0430\u0437\u0430 \u0438\u0437\u043C\u0435\u043D\u0451\u043D",
+      "text": "F-1A212F683B3: \u0421\u043E\u0431\u0438\u0440\u0430\u0435\u0442\u0441\u044F",
+      "orderId": "F-1A212F683B3",
+      "read": false,
+      "createdAt": "2026-11-25T14:05:52.9059037+00:00"
+    },
+    {
+      "id": "1710c0d70a854e489affd2ce70f49fde",
+      "userId": "initial-moderator",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A212F683B3 \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A212F683B3",
+      "read": false,
+      "createdAt": "2026-11-25T13:47:55.1876584+00:00"
+    },
+    {
+      "id": "d9bf8db66ddd490cab4f4b4ddf78b942",
+      "userId": "initial-customer",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A212F60BFE \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A212F60BFE",
+      "read": false,
+      "createdAt": "2026-11-25T13:47:24.5437124+00:00"
+    },
+    {
+      "id": "102b68d601d642d2b431dc2dff30e1b2",
+      "userId": "initial-customer",
+      "title": "\u0417\u0430\u043A\u0430\u0437 \u043F\u0440\u0438\u043D\u044F\u0442",
+      "text": "\u0417\u0430\u043A\u0430\u0437 F-1A212E61E04 \u043F\u0435\u0440\u0435\u0434\u0430\u043D \u0432 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u0443",
+      "orderId": "F-1A212E61E04",
+      "read": true,
+      "createdAt": "2026-11-25T13:30:00.5811015+00:00"
+    }
+  ],
+  "waitlist": [],
+  "passwordResets": []
+}

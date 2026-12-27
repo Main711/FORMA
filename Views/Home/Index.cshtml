@@ -1,0 +1,92 @@
+@model IReadOnlyList<Forma.Web.Models.ProductDto>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="FORMA — тщательно отобранные вещи для повседневной жизни.">
+  <title>FORMA — вещи с характером</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css?v=20261218-2">
+  <script src="/js/site.js?v=20261218-2" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>Бесплатная доставка по России от 10 000 ₽</span><span class="announcement-right">Пн–Вс, 10:00–21:00 <i></i> Москва</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#catalog" aria-label="FORMA, главная">FORMA<span class="wordmark-dot">.</span></a>
+    <nav class="primary-nav" aria-label="Основная навигация">
+      <button class="nav-link active" data-view="catalog">Каталог</button>
+      <button class="nav-link" data-view="saved">Избранное <span id="savedCount" class="nav-count"></span></button>
+      <button class="nav-link" data-view="compare">Сравнение <span id="compareCount" class="nav-count"></span></button>
+      <button class="nav-link" data-view="orders">Заказы</button>
+      <button class="nav-link staff-nav hidden" data-view="admin">Управление</button>
+    </nav>
+    <div class="header-actions">
+      <label class="search-wrap" for="searchInput"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.4 4.4"></path></svg><input id="searchInput" type="search" placeholder="Найти вещь" autocomplete="off"></label>
+      <button class="icon-button notification-trigger" id="notificationButton" aria-label="Уведомления" title="Уведомления"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg><span id="notificationDot" class="notification-dot hidden"></span></button>
+      <button class="icon-button account-trigger" id="accountButton" aria-label="Личный кабинет" title="Личный кабинет"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 20c.5-4 3.2-6 7.5-6s7 2 7.5 6"></path></svg></button>
+      <button class="cart-trigger" id="cartButton" aria-label="Открыть корзину"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.3a2 2 0 0 0 2 1.6h8.3a2 2 0 0 0 2-1.6L21 8H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span>Корзина</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="view active-view" id="catalogView">
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <h1>Вещи, к которым<br>возвращаются<span>.</span></h1>
+          <p>Небольшая коллекция полезных предметов для дома, города и путешествий. Без лишнего, с вниманием к деталям.</p>
+        </div>
+        <button class="feature-story" data-category="Аудио" aria-label="Перейти к аудио">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85" alt="Накладные наушники в тёплом дневном свете">
+          <span class="feature-gradient"></span>
+          <span class="feature-topline"><span>ВЫБОР РЕДАКЦИИ</span><span>01 / 04</span></span>
+          <span class="feature-caption"><span>ЗВУК · ДИЗАЙН · КОМФОРТ</span><strong>Слышать<br>больше.</strong><small>Посмотреть аудиотовары <b>→</b></small></span>
+        </button>
+      </div>
+
+      <div class="catalog-heading">
+        <div><div class="eyebrow">КАТАЛОГ</div><h2>Выбрано для вас</h2></div>
+        <div class="catalog-controls"><label class="filter-control">Бренд <select id="brandSelect" aria-label="Фильтр по бренду"><option value="Все">Все бренды</option>@foreach (var brand in Model.Select(p => p.Brand).Where(b => !string.IsNullOrWhiteSpace(b)).Distinct().OrderBy(b => b)) { <option value="@brand">@brand</option> }</select></label><label class="sort-control">Сортировка <select id="sortSelect" aria-label="Сортировка товаров"><option value="featured">По подборке</option><option value="brandAsc">По бренду</option><option value="nameAsc">По названию</option><option value="priceAsc">Сначала дешевле</option><option value="priceDesc">Сначала дороже</option><option value="rating">По рейтингу</option><option value="stockDesc">Сначала в наличии</option></select></label></div>
+      </div>
+      <div class="catalog-toolbar"><div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Категории"></div><div class="catalog-result" id="catalogResult"></div></div>
+      <div class="catalog-layout">
+        <aside class="catalog-filters" aria-labelledby="filtersTitle">
+          <div class="filters-header"><h3 id="filtersTitle">Фильтры</h3><button type="button" class="text-button" id="clearCatalogFilters">Сбросить</button></div>
+          <fieldset><legend>Цена, ₽</legend><div class="price-filter"><label>От<input id="priceMin" type="number" min="0" step="1" inputmode="numeric" placeholder="0"></label><label>До<input id="priceMax" type="number" min="0" step="1" inputmode="numeric" placeholder="Любая"></label></div><p id="priceFilterError" class="filter-error hidden" role="status">Минимальная цена не должна превышать максимальную.</p></fieldset>
+          <label class="filter-field" for="colorFilter">Цвет<select id="colorFilter"><option value="">Все цвета</option></select></label>
+          <label class="filter-field" for="typeFilter">Вид товара<select id="typeFilter"><option value="">Все виды</option></select></label>
+          <label class="filter-field" for="materialFilter">Материал<select id="materialFilter"><option value="">Все материалы</option></select></label>
+          <label class="filter-check"><input type="checkbox" id="availableFilter"> Только в наличии</label>
+          <label class="filter-check"><input type="checkbox" id="discountFilter"> Со скидкой</label>
+          <p class="filter-hint">Цена учитывает текущую скидку. Бренд и категория выбираются над каталогом.</p>
+        </aside>
+        <div class="catalog-products"><div class="product-grid" id="productGrid"></div>
+        <div class="empty-state hidden" id="emptyCatalog"><span>Ничего не нашлось</span><p>Попробуйте изменить запрос или фильтры.</p><button class="text-button" id="resetFilters">Сбросить фильтры <span>→</span></button></div></div>
+      </div>
+    </section>
+
+    <section class="view secondary-view" id="savedView"><div class="section-topline"><div><div class="eyebrow">ВАША ПОДБОРКА</div><h1>Избранное</h1></div><span id="savedSummary" class="subtle-count"></span></div><div class="product-grid" id="savedGrid"></div><div class="empty-state hidden" id="emptySaved"><span>Пока здесь пусто</span><p>Сохраняйте товары, чтобы вернуться к ним позже.</p><button class="text-button" data-view="catalog">Перейти к каталогу <span>→</span></button></div></section>
+
+    <section class="view secondary-view" id="compareView"><div class="section-topline"><div><div class="eyebrow">СРАВНИТЕ ДЕТАЛИ</div><h1>Сравнение</h1></div><button class="text-button hidden" id="clearCompare">Очистить товары <span>×</span></button></div><div id="compareTableWrap"></div><div class="empty-state hidden" id="emptyCompare"><span>Добавьте пару вещей</span><p>Выберите товары одной категории в каталоге и сопоставьте характеристики.</p><button class="text-button" data-view="catalog">Перейти к каталогу <span>→</span></button></div><section id="brandCompareSection" class="brand-compare" aria-labelledby="brandCompareTitle"><div class="brand-compare-heading"><div><div class="eyebrow">СРАВНЕНИЕ БРЕНДОВ</div><h2 id="brandCompareTitle">Бренды в одной категории</h2></div><label class="filter-control" for="brandCompareCategory">Категория <select id="brandCompareCategory" aria-label="Категория для сравнения брендов"></select></label><button type="button" class="text-button hidden" id="brandCompareClear">Сбросить бренды <span>×</span></button></div><p id="brandCompareNote" class="brand-compare-note"></p><div id="brandCompareChoices" class="brand-compare-choices" role="group" aria-label="Бренды в выбранной категории"></div><div id="brandCompareTableWrap"></div><div id="brandCompareEmpty" class="brand-compare-empty"></div></section></section>
+
+    <section class="view secondary-view" id="ordersView"><div class="section-topline"><div><div class="eyebrow">ВАШИ ПОКУПКИ</div><h1>Заказы</h1></div><button class="outline-button" id="ordersLoginButton">Войти в аккаунт</button></div><div id="ordersList" class="orders-list"></div><div class="empty-state hidden" id="emptyOrders"><span>Первый заказ уже близко</span><p>Выберите то, что понравилось, и оформите доставку.</p><button class="text-button" data-view="catalog">Выбрать товары <span>→</span></button></div></section>
+
+    <section class="view secondary-view" id="accountView"><div class="section-topline"><div><div class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</div><h1>Ваш профиль</h1></div><button class="outline-button hidden" id="logoutButton">Выйти</button></div><div id="accountContent" class="account-content"></div></section>
+
+    <section class="view secondary-view" id="chatView"><div class="section-topline"><div><div class="eyebrow">МЫ НА СВЯЗИ</div><h1>Диалог</h1></div><span class="online-indicator"><i></i> Обычно отвечаем быстро</span></div><div class="chat-layout"><aside class="chat-sidebar"><div class="chat-sidebar-label">ВАШИ ОБРАЩЕНИЯ</div><button class="chat-room active" data-room="general"><span class="room-avatar">F</span><span><b>Команда FORMA</b><small>Задать вопрос</small></span><span class="room-state">●</span></button><div class="chat-sidebar-label room-order-heading">ПО ЗАКАЗАМ</div><div id="supportRooms"></div></aside><div class="chat-panel"><div class="chat-panel-head"><span class="room-avatar">F</span><span><b id="chatTitle">Команда FORMA</b><small id="chatSubtitle">Общий вопрос</small></span></div><div class="chat-messages" id="chatMessages"></div><form class="chat-form" id="chatForm"><input id="chatInput" maxlength="1000" placeholder="Напишите сообщение…" autocomplete="off" required><button class="send-button" type="submit" aria-label="Отправить сообщение"><svg viewBox="0 0 24 24"><path d="m4 4 16 8-16 8 3-8-3-8Zm3 8h13"></path></svg></button></form></div></div></section>
+
+    <section class="view secondary-view" id="adminView"><div class="section-topline"><div><div class="eyebrow">РАБОЧЕЕ ПРОСТРАНСТВО</div><h1>Управление</h1></div><span class="role-label" id="staffRoleLabel"></span></div><div class="admin-tabs"><button class="admin-tab active" data-admin-tab="orders">Заказы <span id="adminOrdersCount">0</span></button><button class="admin-tab" data-admin-tab="products">Каталог</button><button class="admin-tab hidden" id="usersAdminTab" data-admin-tab="users">Пользователи</button></div><div id="adminContent"></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><div><a class="wordmark footer-wordmark" href="#catalog">FORMA<span class="wordmark-dot">.</span></a><p>Хорошие вещи. Честный выбор.<br>Москва, Россия.</p></div><div class="footer-col"><b>Магазин</b><button data-view="catalog">Каталог</button><button data-view="saved">Избранное</button><button data-view="compare">Сравнение</button></div><div class="footer-col"><b>Помощь</b><button data-view="orders">Мои заказы</button><button data-view="chat">Написать нам</button><a href="mailto:hello@forma.store">hello@forma.store</a></div><div class="footer-note"><span>ПОДПИСКА НА НОВОЕ</span><p>Письмо, когда появится что-то стоящее.</p><form id="newsletterForm"><input type="email" placeholder="Ваша почта" required><button type="submit" aria-label="Подписаться">→</button></form></div></div><div class="footer-bottom"><span>© 2026 FORMA STORE</span><span>Сделано с вниманием к деталям</span></div></footer>
+
+  <div class="overlay" id="cartOverlay" aria-hidden="true"><aside class="side-drawer cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="drawer-head"><div><div class="eyebrow">ВАШ ВЫБОР</div><h2 id="cartTitle">Корзина <span id="cartTitleCount"></span></h2></div><button class="close-button" data-close="cartOverlay" aria-label="Закрыть">×</button></div><div id="cartContent" class="cart-content"></div></aside></div>
+  <div class="overlay" id="notificationsOverlay" aria-hidden="true"><aside class="side-drawer notifications-drawer" role="dialog" aria-modal="true" aria-labelledby="notificationsTitle"><div class="drawer-head"><div><div class="eyebrow">ОБНОВЛЕНИЯ</div><h2 id="notificationsTitle">Уведомления</h2></div><button class="close-button" data-close="notificationsOverlay" aria-label="Закрыть">×</button></div><div id="notificationsList" class="notifications-list"></div></aside></div>
+  <div class="overlay modal-overlay" id="productOverlay" aria-hidden="true"><section class="product-modal" role="dialog" aria-modal="true" aria-label="Описание товара"><button class="close-button modal-close" data-close="productOverlay" aria-label="Закрыть">×</button><div id="productDetails"></div></section></div>
+  <div class="overlay modal-overlay" id="authOverlay" aria-hidden="true"><section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="close-button modal-close" data-close="authOverlay" aria-label="Закрыть">×</button><div id="authContent"></div></section></div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+</body>
+</html>
